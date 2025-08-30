@@ -167,4 +167,5 @@ jobs:
       - uses: dtolnay/rust-toolchain@master
         with:
           toolchain: ${{ matrix.toolchain }}
+      - run: where.exe make
       - run: python3 ./.ci/build.py ${{ matrix.features }} --compiler-cache=sccache
